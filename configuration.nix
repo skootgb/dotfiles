@@ -33,6 +33,7 @@
     wl-clipboard
     pavucontrol
     waybar
+    quickshell
     stylua
     virtualbox
     isort
