@@ -1,0 +1,20 @@
+/**
+ *
+ * Author : Aditya Shakya (adi1090x)
+ * Github : @adi1090x
+ * 
+ * Colors
+ **/
+
+* {
+    background:     #0a181680;
+    background-alt: #040e0dFF;
+    foreground:     #FFF7E8FF;
+    selected:       #3dd1b0FF;
+    active:         #FF0000FF;
+    urgent:         #8C00FF;
+}
+
+/** 0a1816FF
+* 040e0d80
+**/
