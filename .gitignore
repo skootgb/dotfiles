@@ -7,13 +7,26 @@
 !.config/**
 !nixos-dotfiles/**
 
+*.log
+*.db
+*.ldb
+*.sqlite
+*.sqlite-wal
+*.sqlite-journal
+*.bak
+*.pem
+*.key
+.env
+
 .config/gh/
+.config/VirtualBox/
+.config/vesktop/
 .config/tor project/
 .config/pulse/
 .config/dconf/
 .config/git/
 .config/**/cache/
-.config/**/Cache/
+.config/**/*Cache*/
 .bash_history
 .zsh_history
 .Xauthority

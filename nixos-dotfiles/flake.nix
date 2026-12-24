@@ -29,7 +29,9 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
-            users.skoot = import ./home.nix;
+            users = {
+              "skoot" = import ./home.nix;
+            };
             backupFileExtension = "backup";
           };
         }

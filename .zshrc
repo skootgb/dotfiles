@@ -13,5 +13,20 @@ source ~/.p10k.zsh
 alias rebuild='sudo nixos-rebuild switch --flake .#NOSC2'
 alias hypr='start-hyprland'
 
+(cat ~/.cache/wal/sequences &)
+
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+ZSH_HIGHLIGHT_STYLES[builtin]='fg=#ADC4AE'
+ZSH_HIGHLIGHT_STYLES[command]='fg=#ADC4AE'
+ZSH_HIGHLIGHT_STYLES[alias]='fg=#ADC4AE'
+ZSH_HIGHLIGHT_STYLES[path]='fg=#3dd1b0'
+ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=#5B7360'
+
+
+
+
+
+
+

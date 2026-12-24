@@ -33,12 +33,15 @@
   environment.systemPackages = with pkgs; [
     neovim
     wl-clipboard
+    python3
+    yazi
+    vesktop 
+    nautilus
     pavucontrol
     zsh
     rofi
     quickshell
     stylua
-    virtualbox
     isort
     rustfmt
     btop
@@ -46,6 +49,7 @@
     tor-browser
     hyprpaper
     inputs.rose-pine-hyprcursor.packages.${pkgs.system}.default
+    pywal
     bluez
     nwg-look
     bluez-tools
